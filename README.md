@@ -36,12 +36,12 @@
 ## 📊 GitHub Stats
 <p align="center">
   <picture>
-    <source srcset="https://raw.githubusercontent.com/imLuckii/github-stats/master/generated/overview.svg#gh-dark-mode-only">
-    <img alt="GitHub Stats Overview" src="https://raw.githubusercontent.com/imLuckii/github-stats/master/generated/overview.svg">
+    <source srcset="https://raw.githubusercontent.com/imLuckii/github-stats/generated/overview.svg#gh-dark-mode-only">
+    <img alt="GitHub Stats Overview" src="https://raw.githubusercontent.com/imLuckii/github-stats/generated/overview.svg">
   </picture>
   <br>
   <picture>
-    <source srcset="https://raw.githubusercontent.com/imLuckii/github-stats/master/generated/languages.svg#gh-dark-mode-only">
-    <img alt="GitHub Languages" src="https://raw.githubusercontent.com/imLuckii/github-stats/master/generated/languages.svg">
+    <source srcset="https://raw.githubusercontent.com/imLuckii/github-stats/generated/languages.svg#gh-dark-mode-only">
+    <img alt="GitHub Languages" src="https://raw.githubusercontent.com/imLuckii/github-stats/generated/languages.svg">
   </picture>
 </p>
