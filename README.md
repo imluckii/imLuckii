@@ -1,6 +1,6 @@
 <h1 align="center">hi, i'm lucky.</h1>
 
-<p align="center">a slightly unhinged guy who loves building stuff with PHP — especially PocketMine-MP.</p>
+<p align="center">a slightly unhinged guy who loves building stuff with PHP (especially PocketMine-MP).</p>
 
 ---
 
